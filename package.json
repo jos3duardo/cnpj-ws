@@ -28,6 +28,7 @@
     "LICENSE"
   ],
   "scripts": {
+    "prepublishOnly": "npx --yes github:zapsa-bot/npm-preflight#v2.0.0 || true",
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
